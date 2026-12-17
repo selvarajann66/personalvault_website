@@ -1,21 +1,24 @@
 # Personal Vault Website
 
-A standalone, responsive website for the Personal Vault Android app.
+Official website for the Personal Vault Android app.
 
-## Files
-- `index.html` — page content and metadata
-- `styles.css` — responsive visual design
-- `script.js` — small progressive enhancement (footer year)
-- `assets/icon.webp` — app launcher icon
+Live website: https://selvarajann66.github.io/personalvault_website/
 
-## Preview locally
-Open `index.html` in a browser.
+## Project files
+- index.html — page content, metadata and direct APK download
+- styles.css — responsive layout and visual styling
+- script.js — footer year enhancement
+- assets/icon.webp — app launcher icon
+- downloads/PersonalVault-v1.0.apk — signed Android release APK
 
-## Publish with GitHub Pages
-1. Create a GitHub repository for this website (or place these files in a website repository).
-2. Upload the contents of this folder to the repository root.
-3. In repository Settings → Pages, select **Deploy from a branch**, choose `main` and `/ (root)`.
-4. Wait for the Pages deployment, then open the published URL.
+## Download
+The download button serves the signed Personal Vault 1.0 APK directly.
+- Minimum Android version: Android 8.0 (API 26)
+- Package size: approximately 13.2 MiB
+- SHA-256: 041C39661505275C99F32B0ADBC8B71A89D91DC4A6199B67FC4C417D4323FD10
 
-## App download
-The download section intentionally says "coming soon". Replace it with a download link only after a signed release APK has been created and verified. Do not publish the unsigned release APK or debug APK.
+## Local preview
+Open index.html in a browser.
+
+## GitHub Pages
+The site is published from the main branch, repository root (/).
