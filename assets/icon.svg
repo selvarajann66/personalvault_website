@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101c3a"/><stop offset="1" stop-color="#050b20"/></linearGradient>
+ <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#58f0ef"/><stop offset=".52" stop-color="#168cf5"/><stop offset="1" stop-color="#3151d8"/></linearGradient>
+ <linearGradient id="lock" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#a8d6ff"/></linearGradient>
+ <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="512" height="512" rx="112" fill="url(#bg)"/>
+<rect x="9" y="9" width="494" height="494" rx="105" fill="none" stroke="#277cf2" stroke-opacity=".55" stroke-width="8"/>
+<path d="M256 65 414 125v116c0 105-66 168-158 214C164 409 98 346 98 241V125Z" fill="url(#shield)" filter="url(#glow)"/>
+<path d="M256 91 389 141v100c0 88-53 143-133 185-80-42-133-97-133-185V141Z" fill="#081631" stroke="#8df7ff" stroke-opacity=".85" stroke-width="5"/>
+<path d="M190 229v-31c0-37 29-67 66-67s66 30 66 67v31h-30v-31c0-20-16-36-36-36s-36 16-36 36v31Z" fill="url(#lock)"/>
+<rect x="164" y="215" width="184" height="151" rx="27" fill="url(#lock)" stroke="#65eaff" stroke-width="5"/>
+<circle cx="256" cy="276" r="19" fill="#0b1a3d"/>
+<path d="M246 289h20l12 39h-44Z" fill="#0b1a3d"/>
+<path d="M256 65v28" stroke="#b9ffff" stroke-width="7" stroke-linecap="round" opacity=".9"/>
+</svg>

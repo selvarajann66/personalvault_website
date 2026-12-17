@@ -8,7 +8,7 @@ Live website: https://selvarajann66.github.io/personalvault_website/
 - index.html — page content, metadata and direct APK download
 - styles.css — responsive layout and visual styling
 - script.js — footer year enhancement
-- assets/icon.webp — app launcher icon
+- assets/icon.svg — Personal Vault shield-and-lock favicon and website branding icon
 - downloads/PersonalVault-v1.0.apk — signed Android release APK
 
 ## Download
