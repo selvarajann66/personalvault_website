@@ -74,3 +74,4 @@ footer{max-width:1180px;margin:auto;padding:25px 28px 35px;border-top:1px solid 
 .download-checksum strong{color:#dce5ff;letter-spacing:.12em}
 .download-checksum code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:10px}
 a:focus-visible{outline:2px solid #d4deff;outline-offset:4px}
+.footer-contact{display:flex;flex-direction:column;align-items:flex-start;gap:7px;line-height:1.55}.footer-contact strong{font-size:9px;letter-spacing:.16em;color:#dce3f1}.footer-contact span{font-size:10px;color:#7e899c}.footer-contact a{font-size:10px;color:#b7c8f4;text-decoration:none}.footer-contact a:hover{color:#fff}
